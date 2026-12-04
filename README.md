@@ -54,13 +54,7 @@ class CollinsIkiara:
 ### Dev Tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=git,postman,vscode"/>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black" alt="Swagger"/>
-  <img src="https://badgen.net/badge/icon/slack?icon=slack&label" alt="Slack"/>
-  <img src="https://img.shields.io/badge/Linear-5E6AD2?style=for-the-badge&logo=linear&logoColor=white" alt="Linear"/>
+  <img src="https://skill-icons.alanreisanjo.workers.dev/icons?i=git,githubactions,docker,kubernetes,grafana,opentelemetry,swagger,postman,vscode,slack,linear" alt="Dev Tools" />
 </p>
 
 ---
@@ -95,11 +89,15 @@ class CollinsIkiara:
 
 # 📚 Currently Learning
 
-* 🏛️ System Design
-* ⚡ Nest.js
-* 🎨 Vue.js
-* 🖼️ Nuxt.js
-* 🐳 Docker
+- 🏛️ System Design
+- ♾️ DevOps
+- ⚡ Nest.js
+- 🎨 Vue.js
+- 🖼️ Nuxt.js
+- 🐳 Docker
+- ☸️ Kubernetes
+- 🔭 OpenTelemetry
+- 📊 Grafana
 
 ---
 
