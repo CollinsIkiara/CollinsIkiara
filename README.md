@@ -3,9 +3,7 @@
 </h1>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&random=false&width=700&lines=%F0%9F%92%BB+Backend+Developer;%F0%9F%90%8D+Python+%7C+Django+Developer;%E2%9A%A1+REST+API+Enthusiast;%F0%9F%8F%9B%EF%B8%8F+System+Design+Learner;%F0%9F%8C%B1+Always+Learning+Something+New" alt="Typing SVG" />
-</div>
-
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&random=false&width=700&lines=%F0%9F%92%BB+Backend+Developer;%F0%9F%90%8D+Python+%7C+Django+Developer;%E2%9A%A1+REST+API+Enthusiast;%E2%99%BE%EF%B8%8F+Applying+DevOps+Principles;%F0%9F%8F%9B%EF%B8%8F+System+Design+Learner;%F0%9F%8C%B1+Always+Learning+Something+New" alt="Typing SVG" />
 </div>
 
 ---
