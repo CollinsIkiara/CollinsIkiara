@@ -22,7 +22,7 @@ jobs:
         uses: actions/checkout@v6
 
       - name: Generate GitHub streak stats
-        uses: zients/github-readme-streak-stats@v2
+        uses: DenverCoder1/github-readme-streak-stats@v1
         with:
           options: user=CollinsIkiara&theme=tokyonight&hide_border=true&border_radius=12&disable_animations=true
           path: profile/streak.svg
