@@ -34,7 +34,7 @@ class CollinsIkiara:
 ### Languages
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,javascript,typescript"/>
+  <img src="https://skillicons.dev/icons?i=python,javascript,typescript,go"/>
 </p>
 
 ### Backend
@@ -92,6 +92,7 @@ class CollinsIkiara:
 - ⚡ Nest.js
 - 🎨 Vue.js
 - 🖼️ Nuxt.js
+- 🐹 Go
 - 🐳 Docker
 - ☸️ Kubernetes
 - 🔭 OpenTelemetry
